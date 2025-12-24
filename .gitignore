@@ -1,0 +1,47 @@
+# ========================
+# Environment variables
+# ========================
+.env
+.env.*
+!.env.example
+
+# ========================
+# Python / Backend
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.log
+
+# ========================
+# Node / Frontend
+# ========================
+node_modules/
+dist/
+build/
+.vite/
+
+# ========================
+# OS / Editor
+# ========================
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ========================
+# PDF / temp files
+# ========================
+*.pdf
+*.tmp
+*.temp
+
+# ========================
+# Astra / secrets
+# ========================
+*.key
+*.pem

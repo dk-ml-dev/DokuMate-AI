@@ -1,0 +1,10 @@
+fastapi>=0.124.0
+pydantic>=2.12.0
+pydantic-settings>=2.2.1
+uvicorn[standard]
+langchain
+langchain-community
+langchain-astradb
+langchain-ollama
+reportlab
+python-dotenv
